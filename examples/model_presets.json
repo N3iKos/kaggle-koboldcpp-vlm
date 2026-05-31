@@ -1,0 +1,14 @@
+{
+  "gemma4_e4b_unsloth_q4km": {
+    "model_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_K_M.gguf",
+    "mmproj_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/mmproj-BF16.gguf",
+    "recommended_profile": "stable",
+    "notes": "Stable baseline tested with KoboldCpp + mmprojcpu on Kaggle dual T4."
+  },
+  "custom": {
+    "model_url": "",
+    "mmproj_url": "",
+    "recommended_profile": "stable",
+    "notes": "Fill your own GGUF and mmproj URLs."
+  }
+}
